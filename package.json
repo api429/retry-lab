@@ -1,0 +1,11 @@
+{
+  "name": "api429-retry-lab",
+  "version": "0.1.0",
+  "description": "Bounded HTTP 429 retries and a reproducible localhost experiment",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js", "LICENSE", "README.md"],
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "experiment": "node experiment.js" }
+}
