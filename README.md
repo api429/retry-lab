@@ -74,3 +74,7 @@ The defaults permit one initial call and require explicit replay consent and cla
 [Подробнее об ошибке 429](https://api429.com/errors/429-too-many-requests) · [Код эксперимента](experiment.js) · [Данные по тактам](results/batches.csv)
 
 MIT · API429
+
+## Live measurement, 25 December 2026
+
+[GPT-6 Luna, 9,953 attempts](results/luna-20261225/README.md) · [По-русски](results/luna-20261225/ru.md) · [Offline reproduction](results/luna-20261225/analyze.py)
