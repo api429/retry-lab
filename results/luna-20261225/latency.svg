@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="390" viewBox="0 0 860 390">
+<rect width="860" height="390" fill="#111923"/>
+<g font-family="sans-serif" fill="white" font-size="18">
+<text x="24" y="40" font-size="24">GPT-6 Luna · API429 · 2026-12-25</text>
+<text x="24" y="78">Batch width · valid n</text>
+<text x="240" y="78" fill="#70e3cc">p50 (ms)</text>
+<text x="365" y="78" fill="#ffbb73">p95 (ms)</text>
+<text x="24" y="128">1 · 1989</text>
+<rect x="240" y="105" width="290.2" height="16" fill="#70e3cc"/>
+<text x="540.2" y="120">5804</text>
+<rect x="240" y="130" width="460.8" height="16" fill="#ffbb73"/>
+<text x="710.8" y="145">9216</text>
+<text x="24" y="198">2 · 3975</text>
+<rect x="240" y="175" width="296.35" height="16" fill="#70e3cc"/>
+<text x="546.35" y="190">5927</text>
+<rect x="240" y="200" width="456.65" height="16" fill="#ffbb73"/>
+<text x="706.65" y="215">9133</text>
+<text x="24" y="268">4 · 3969</text>
+<rect x="240" y="245" width="305.6" height="16" fill="#70e3cc"/>
+<text x="555.6" y="260">6112</text>
+<rect x="240" y="270" width="471.55" height="16" fill="#ffbb73"/>
+<text x="721.55" y="285">9431</text>
+<text x="24" y="338">All · 9933</text>
+<rect x="240" y="315" width="298.55" height="16" fill="#70e3cc"/>
+<text x="548.55" y="330">5971</text>
+<rect x="240" y="340" width="460.8" height="16" fill="#ffbb73"/>
+<text x="710.8" y="355">9216</text>
+</g></svg>
